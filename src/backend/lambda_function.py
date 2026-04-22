@@ -1,9 +1,6 @@
 import json
 import numpy as np
 
-# Cargar el modelo entrenado
-# with open('mlp_model_sklearn.pkl', 'rb') as f:
-#     model = pickle.load(f)
 
 # Cargar el modelo entrenado
 with open('mlp_weights.json', 'r') as f:
