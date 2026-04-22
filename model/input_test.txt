@@ -1,0 +1,40 @@
+ID,Price,Levy,Manufacturer,Model,Prod. year,Category,Leather interior,Fuel type,Engine volume,Mileage,Cylinders,Gear box type,Drive wheels,Doors,Wheel,Color,Airbags
+45776662,51746,891,BMW,330,2016,Sedan,Yes,Petrol,2.0 Turbo,51000 km,4.0,Tiptronic,Rear,04-May,Left wheel,Blue,10
+
+891,
+BMW,
+330,
+2016,
+Sedan,
+Yes,
+Petrol,
+2.0 Turbo,
+51000 km,
+4.0,
+Tiptronic,
+Rear,
+04-May,
+Left wheel,
+Blue,
+10
+
+{
+  "Levy": 0.45700839561321155,
+  "Manufacturer": 0.275164,
+  "Model": -0.046718,
+  "Prod. year": 0.9008591164748477,
+  "Category": 0.180187,
+  "Leather interior": 0.611347,
+  "Fuel type": -0.254231,
+  "Engine volume": -0.35556629171626164,
+  "Mileage": -0.030454662566596045,
+  "Cylinders": -0.4898517911778788,
+  "Gear box type": 0.493815,
+  "Drive wheels": 1.909056,
+  "Doors": 0.1851574012484167,
+  "Wheel": -0.283598,
+  "Color": 0.669751,
+  "Airbags": 0.7970531367150325,
+  "Turbo": 3.026551422546869
+}
+

@@ -1,0 +1,12 @@
+name: tc3003b
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pandas
+  - ipykernel
+  - scikit-learn
+  - tqdm
+  - matplotlib
+  - seaborn
+prefix: /home/mapa/anaconda3/envs/tc3003b
